@@ -1,7 +1,9 @@
 # COMANDOS BÁSICOS DE GIT
 # Taller – Git & GitHub (flujo individual, sin ramas)
-Nombre: Mariana Cruz Franco
+Nombre: Mariana Cruz 
 Matrícula: 2233071220
+
+Esto es desde visual
 
 ====================================================================
 0) AYUDA RÁPIDA (para cuando te trabes)
